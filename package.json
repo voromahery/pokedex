@@ -25,7 +25,7 @@
     "last 1 chrome versions"
   ],
   "devDependencies": {
-    "rimraf": "^3.0.2",
+    "rimraf": "^6.1.4",
     "serve": "^14.2.8",
     "shadow-cljs": "2.28.14"
   },
